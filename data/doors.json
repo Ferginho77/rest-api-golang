@@ -1,0 +1,7 @@
+[
+  { "id": 1, "pintu": "Pintu Kamar 1", "status": "Terbuka" },
+  { "id": 2, "pintu": "Pintu Kamar 2", "status": "Tertutup" },
+  { "id": 3, "pintu": "Pintu Dapur", "status": "Terbuka" },
+  { "id": 4, "pintu": "Pintu Gudang", "status": "Terkunci" },
+  { "id": 5, "pintu": "Pintu Belakang", "status": "Tertutup" }
+]
